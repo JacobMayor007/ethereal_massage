@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1071394678331",
+    "project_id": "jetpackpractice-a3b40",
+    "storage_bucket": "jetpackpractice-a3b40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071394678331:android:d54d88a828024e79359e1e",
+        "android_client_info": {
+          "package_name": "com.example.jetpackpractice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbhteKWHR8aCKJ00JsllMFC1ft6ll8HPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
